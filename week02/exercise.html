@@ -1,0 +1,156 @@
+<!doctype html>
+<html>
+  <head>
+    <title>hello world</title>
+    <style type="text/css">
+      div {
+        border-style: dotted; /*ลักษณะเส้นขอบ */
+        border-width: 1px; /*ขนาดเส้นขอบ   */
+        border-color: red; /*ชื่อสีหรือรหัสสีเส้นขอบ*/
+        background: white; /*ชื่อสีหรือรหัสสี background*/
+        text-shadow: 2px 2px red; /*เงาอักษรขนาดบนแนวนอน ขนาดบนแนวตั้ง สี*/
+        width: 10px; /*ขนาดความกว้างคงที่*/
+        width: 100%; /*ขนาดความกว้างเป็น % */
+      }
+      div #text_red {
+        color: red; /*สีตัวอักษร */
+      }
+      div .text_green {
+        color: green; /*สีตัวอักษร */
+      }
+      pre {
+        border-style: line; /*ลักษณะเส้นขอบ */
+        border-width: 5px; /*ขนาดเส้นขอบ   */
+        border-color: blueviolet; /*ชื่อสีหรือรหัสสีเส้นขอบ*/
+        background: greenyellow; /*ชื่อสีหรือรหัสสี background*/
+        text-shadow: 5px 5px palevioletred; /*เงาอักษรขนาดบนแนวนอน ขนาดบนแนวตั้ง สี*/
+        width: 5px; /*ขนาดความกว้างคงที่*/
+        width: 50%; /*ขนาดความกว้างเป็น % */
+      }
+
+      header {
+        border-style: line; /*ลักษณะเส้นขอบ */
+        border-width: 5px; /*ขนาดเส้นขอบ   */
+        border-color: blue; /*ชื่อสีหรือรหัสสีเส้นขอบ*/
+        background: yellow; /*ชื่อสีหรือรหัสสี background*/
+        text-shadow: 5px 5px palevioletred; /*เงาอักษรขนาดบนแนวนอน ขนาดบนแนวตั้ง สี*/
+        width: 5px; /*ขนาดความกว้างคงที่*/
+        width: 80%; /*ขนาดความกว้างเป็น % */
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>ข้อความ / เนื้อหา / เมนู</header>
+    <footer>ข้อความ / เนื้อหา / เมนู</footer>
+    <section>ข้อความ / เนื้อหา</section>
+    <article>ข้อความ / เนื้อหา</article>
+    <nav><a href="“url" ของเพจ”>ข้อความ</a> รายการลิงค์</nav>
+    <aside>ข้อความ / เนื้อหา / เมนู</aside>
+
+    <div id="“text_red”">Hello world</div>
+    <div class="“text_green”">Hello world</div>
+    <div class="“text_green”">Hello world</div>
+    <div class="“text_green”">Hello world</div>
+    <div class="“text_green”">Hello world</div>
+
+    <div>
+      Hello <br />
+      world
+      <hr />
+    </div>
+
+    <h1>สินค้ามาใหม่ div</h1>
+    <div>
+      รายการสินค้ามาใหม่ประจำสัปดาห์ 1. ข้าวไรซ์เบอรี่ตรา Sunny 2. สบู่สมุนไพร
+      Sunny 3. ชาดอกคำฝอย sunny
+    </div>
+
+    <h1>สินค้ามาใหม่ pre</h1>
+    <pre>
+รายการสินค้ามาใหม่ประจำสัปดาห์
+1. ข้าวไรซ์เบอรี่ตรา Sunny
+2. สบู่สมุนไพร Sunny
+3. ชาดอกคำฝอย sunny
+</pre
+    >
+    <div>
+      <a href="https://www.w3schools.com/html"> Jump to Chapter 4 </a>
+      <img
+        src="https://theherotoys.com/wp-content/uploads/2018/07/PD1530356639YWz.jpg"
+        alt="Antman"
+        width="500"
+      />
+    </div>
+    <table border="10">
+      <tr>
+        <th>Firstname(หัวตาราง)</th>
+        <th>Lastname(หัวตาราง)</th>
+        <th>Age(หัวตาราง)</th>
+      </tr>
+      <tr>
+        <td>Jill (ข้อมูล)</td>
+        <td>Smith (ข้อมูล)</td>
+        <td>50 (ข้อมูล)</td>
+      </tr>
+      <tr>
+        <td>Jill (ข้อมูล)</td>
+        <td>Smith (ข้อมูล)</td>
+        <td>50 (ข้อมูล)</td>
+      </tr>
+    </table>
+    <h2>An unordered HTML list</h2>
+    <ul>
+      <li>Coffee</li>
+      <li>Tea</li>
+      <li>Milk</li>
+    </ul>
+
+    <h2>An ordered HTML list</h2>
+    <ol type="a">
+      <li>Coffee</li>
+      <li>Tea</li>
+      <li>Milk</li>
+    </ol>
+    <form action="/action_page.php">
+      First name: <br />
+      <input type="text" name="firstname" value="Mickey" />
+      <br />
+      Last name: <br />
+      <input type="text" name="lastname" value="Mouse" />
+      <br /><br />
+      <input type="submit" value="Submit" />
+    </form>
+    button <input type="button" value="Click me" /> <br />
+    checkbox <input type="checkbox" checked /> option 1
+    <input type="checkbox" /> option 2 <br />
+    color <input type="color" value="#ff0000" /> <br />
+    date <input type="date" value="2024-06-01" /> <br />
+    datetime-local <input type="datetime-local" value="2024-06-01T12:00" />
+    <br />
+    email <input type="email" value="example@example.com" /> <br />
+    file <input type="file" /> <br />
+    hidden <input type="hidden" value="hiddenValue" /> <br />
+    image
+    <input
+      type="image"
+      src="https://picsum.photos/200/300"
+      alt="Example Image"
+    />
+    <br />
+    month <input type="month" value="2024-06" /> <br />
+    number <input type="number" value="42" /> <br />
+    password <input type="password" value="password123" /> <br />
+    radio <input type="radio" name="test" checked /> option 1
+    <input type="radio" name="test" /> option 2<br />
+    range <input type="range" value="50" /> <br />
+    reset <input type="reset" value="Reset" /> <br />
+    search <input type="search" value="Search query" /> <br />
+    submit <input type="submit" value="Submit" /> <br />
+    tel <input type="tel" value="0123456789" /> <br />
+    text <input type="text" value="Sample text" /> <br />
+    time <input type="time" value="12:00" /> <br />
+    url <input type="url" value="https://example.com" /> <br />
+    week <input type="week" value="2024-W23" /> <br />
+  </body>
+</html>
